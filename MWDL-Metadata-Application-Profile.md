@@ -27,7 +27,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 * [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
 * [publisher](https://github.com/mountainwestdl/mwdl-map/wiki/Publisher)
 * [relation](https://github.com/mountainwestdl/mwdl-map/wiki/Relation)
-* rights
+* [rights](https://github.com/mountainwestdl/mwdl-map/wiki/Rights)
 * source
 * spatial
 * subject
