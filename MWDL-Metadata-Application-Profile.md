@@ -24,7 +24,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 * genre
 * identifier
 * isPartOf
-* language
+* [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
 * publisher
 * relation
 * rights
