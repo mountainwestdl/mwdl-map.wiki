@@ -7,9 +7,9 @@ colleges, public libraries, museums, archives, historical societies, government 
 
 
 ## Table of Contents
-### 1. [Acknowledgments, Versioning, and Licensing](https://github.com/lizwoolcott/MWDLtest/wiki/Acknowledgements,-Versioning,-and-Licensing)
-### 2. [Best Practices for Creating Metadata](https://github.com/lizwoolcott/MWDLtest/wiki/Best-Practices-for-Creating-Metadata)
-### 3. [Explanation of Element Tables](https://github.com/lizwoolcott/MWDLtest/wiki/Explanation-of-Table-Components)
+### 1. [Acknowledgments, Versioning, and Licensing](https://github.com/mountainwestdl/mwdl-map/wiki/Acknowledgements,-Versioning,-and-Licensing)
+### 2. [Best Practices for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
+### 3. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 ### 4. Element Tables
 * abstract
 * alternative
@@ -17,7 +17,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 * conversionSpecs
 * coverage
 * creator
-* [date](https://github.com/lizwoolcott/MWDLtest/wiki/Date)
+* [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
 * description
 * extent
 * format
