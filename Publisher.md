@@ -1,4 +1,4 @@
-````|Element Name|publisher|
+|Element Name|publisher|
 |:-----------|:---|
 |Label|Publisher|
 |DC Definition|An entity responsible for making the resource available.|
