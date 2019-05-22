@@ -9,10 +9,7 @@
 See General Guidelines for Digital Metadata under “Copyright” for more
 information applicable to all types of rights.|
 |Refines/Refinement|Other specialized Dublin Core elements can refine rights but are not
-frequently used. These include:  
-* accessRights
-* license
-Consult http://dublincore.org/documents/dcmi‐terms/ for definitions| 
+frequently used. These include:  * accessRights * license Consult [DCMI Terms](http://www.dublincore.org/specifications/dublin-core/dcmi-terms/) for definitions| 
 |Schemes|None|
 |DC Mapping|**dcterms:rights**|
 |MARC Mapping|None|
