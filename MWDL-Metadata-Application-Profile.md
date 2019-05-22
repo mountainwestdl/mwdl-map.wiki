@@ -25,11 +25,10 @@ colleges, public libraries, museums, archives, historical societies, government 
 * identifier
 * isPartOf
 * [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
-* publisher
+* [publisher](https://github.com/mountainwestdl/mwdl-map/wiki/Publisher)
 * relation
 * rights
 * source
-* spatial
 * spatial
 * subject
 * tableOfContents
