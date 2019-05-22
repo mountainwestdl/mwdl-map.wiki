@@ -20,12 +20,11 @@
 * genre
 * identifier
 * isPartOf
-* language
-* publisher
-* relation
+* [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
+* [publisher](https://github.com/mountainwestdl/mwdl-map/wiki/Publisher)
+* [relation](https://github.com/mountainwestdl/mwdl-map/wiki/Relation)
 * rights
 * source
-* spatial
 * spatial
 * subject
 * tableOfContents
