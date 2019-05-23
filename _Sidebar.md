@@ -24,13 +24,13 @@
 * [publisher](https://github.com/mountainwestdl/mwdl-map/wiki/Publisher)
 * [relation](https://github.com/mountainwestdl/mwdl-map/wiki/Relation)
 * [rights](https://github.com/mountainwestdl/mwdl-map/wiki/Rights)
-* source
-* spatial
-* subject
-* tableOfContents
-* temporal
-* title
-* transcription
-* type
+* [source](https://github.com/mountainwestdl/mwdl-map/wiki/Source)
+* [spatial](https://github.com/mountainwestdl/mwdl-map/wiki/Spatial)
+* [subject](https://github.com/mountainwestdl/mwdl-map/wiki/Subject)
+* [tableOfContents](https://github.com/mountainwestdl/mwdl-map/wiki/TableOfContents)
+* [temporal](https://github.com/mountainwestdl/mwdl-map/wiki/Temporal)
+* [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
+* [transcription[(https://github.com/mountainwestdl/mwdl-map/wiki/Transcription)
+* [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
 
