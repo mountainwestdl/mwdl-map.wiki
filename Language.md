@@ -1,6 +1,6 @@
 |Element Name|language|
 |:-----------|:---|
-|Label|language|
+|Label|Language|
 |DC Definition|A language of the resource.|
 |Is Field Required?|****Optional****|
 |Is Field Repeatable?|Yes|
