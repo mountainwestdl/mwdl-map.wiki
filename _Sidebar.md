@@ -30,7 +30,7 @@
 * [tableOfContents](https://github.com/mountainwestdl/mwdl-map/wiki/TableOfContents)
 * [temporal](https://github.com/mountainwestdl/mwdl-map/wiki/Temporal)
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
-* [transcription[(https://github.com/mountainwestdl/mwdl-map/wiki/Transcription)
+* [transcription](https://github.com/mountainwestdl/mwdl-map/wiki/Transcription)
 * [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
 
