@@ -21,7 +21,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 * [description](https://github.com/mountainwestdl/mwdl-map/wiki/Description)
 * [extent](https://github.com/mountainwestdl/mwdl-map/wiki/Extent)
 * [format](https://github.com/mountainwestdl/mwdl-map/wiki/Format)
-* genre
+* [genre](https://github.com/mountainwestdl/mwdl-map/wiki/Genre)
 * identifier
 * isPartOf
 * [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
