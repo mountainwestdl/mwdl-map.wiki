@@ -14,7 +14,7 @@
 * [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
-* description
+* [description](https://github.com/mountainwestdl/mwdl-map/wiki/Description)
 * extent
 * format
 * genre
