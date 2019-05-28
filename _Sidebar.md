@@ -12,7 +12,7 @@
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
 * [conversionSpecifications](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
 * [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
-* creator
+* [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
 * description
 * extent
