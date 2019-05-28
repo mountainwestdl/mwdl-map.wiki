@@ -11,7 +11,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 ### 2. [Best Practices for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
 ### 3. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 ### 4. Element Tables
-* [abstract] (https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
+* [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
 * alternative
 * contributor
 * conversionSpecs
