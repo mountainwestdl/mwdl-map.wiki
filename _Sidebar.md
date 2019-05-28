@@ -10,7 +10,7 @@
 * [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
 * [alternative](https://github.com/mountainwestdl/mwdl-map/wiki/Alternative)
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
-* [conversionSpecs](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
+* [conversionSpecifications](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
 * coverage
 * creator
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
