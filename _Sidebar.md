@@ -9,7 +9,7 @@
 ## Element Tables
 * [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
 * [alternative](https://github.com/mountainwestdl/mwdl-map/wiki/Alternative)
-* contributor
+* [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
 * conversionSpecs
 * coverage
 * creator
