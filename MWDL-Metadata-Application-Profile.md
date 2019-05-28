@@ -15,7 +15,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 * [alternative](https://github.com/mountainwestdl/mwdl-map/wiki/Alternative)
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
 * [conversionSpecifications](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
-* coverage
+* [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
 * creator
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
 * description
