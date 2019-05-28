@@ -1,0 +1,11 @@
+|Element Name|genre|
+|:-----------|:---|
+|Label|Genre|
+|DC Definition|A summary of the resource.|
+|Is Field Required?|Optional|
+|Is Field Repeatable?|No|
+|How to Use||
+|Refines/Refinement|Refines _description_| 
+|Schemes|None|
+|DC Mapping|**dcterms:abstract**|
+|MARC Mapping|520|
