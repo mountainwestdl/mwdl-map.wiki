@@ -7,7 +7,7 @@
 ## [Explanation of Table Components](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 
 ## Element Tables
-* abstract
+* [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
 * alternative
 * contributor
 * conversionSpecs
