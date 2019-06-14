@@ -1,6 +1,5 @@
-|Element Name|date|
+|Element Label|Creation Date|
 |:-----------|:---|
-|Label|Date|
 |Field Definition|DC: A point or period of time associated with an event in the lifecycle of the resource. MODS: the date that the resource was published, released or issued.|
 |Is Field Required?|****Required****|
 |Is Field Repeatable?|No|
