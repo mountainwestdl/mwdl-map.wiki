@@ -1,6 +1,9 @@
 ## MARC mapping
 MARC tags are provided in each table to clarify the type of data contained in a field as well as to
 facilitate mapping data from Dublin Core records to MARC records.
+## MODS mapping
+MODS tags are provided in each table to clarify the type of data contained in a field as well as to
+facilitate mapping data from MODS records to Dublin Core records.
 ## Requirement status
 ****Required****: Field must be included in record. There are eight required fields:  
 * date
@@ -12,8 +15,8 @@ facilitate mapping data from Dublin Core records to MARC records.
 * title
 * type
 
-****Mandatory if applicable****: If the data is known, field must be included in record. There are two
-mandatory if applicable fields:
+****Recommended****: If the data is known, field must be included in record. There are two
+recommended fields:
 * conversionSpecifications
 * creator
 
