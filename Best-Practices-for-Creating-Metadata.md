@@ -1,13 +1,12 @@
 ## MARC mapping
-MARC tags are provided in each table to clarify the type of data contained in a field as well as to
+MARC tags are provided in each table to clarify the type of data contained in an element as well as to
 facilitate mapping data from Dublin Core records to MARC records.
 ## MODS mapping
-MODS tags are provided in each table to clarify the type of data contained in a field as well as to
+MODS tags are provided in each table to clarify the type of data contained in an element as well as to
 facilitate mapping data from MODS records to Dublin Core records.
 ## Requirement status
-****Required****: Field must be included in record. There are eight required fields:  
+****Required****: Element must be included in record. There are seven elements fields:  
 * date
-* description
 * format
 * identifier
 * rights
@@ -15,12 +14,13 @@ facilitate mapping data from MODS records to Dublin Core records.
 * title
 * type
 
-****Recommended****: If the data is known, field must be included in record. There are two
+****Recommended****: If the data is known, we strongly encourage it be included in records. There are three
 recommended fields:
 * conversionSpecifications
 * creator
+* description
 
-****Optional****:  Inclusion of field is up to the discretion of the collection manager
+****Optional****:  Inclusion of element is up to the discretion of the collection manager
 
 ## Adding local fields not covered by this profile
 This profile does not prohibit collection managers/metadata creators from adding other fields to
