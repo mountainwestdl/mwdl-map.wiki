@@ -43,7 +43,7 @@ Library of Congress Subject Headings and Medical Subject Headings), use a differ
 vocabulary and identify the vocabulary in the field label ‐‐ e.g., SubjectLCSH or Subject (LCSH), and
 SubjectMeSH or Subject (MeSH).
 
-##Notes on format element
+## Notes on format element
 New media types and applications are always emerging. If the resource format being described is not yet part of the MIME type list, follow the MIME convention by selecting a broad category of object format (audio, video, application, etc.) for the first part of the MIME type. For the second half of the MIME type, use the file extension that is usually attached to files of this format. 
 
 ## Additional guidelines
