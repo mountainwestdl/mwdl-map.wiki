@@ -8,4 +8,4 @@
 |Schemes|[Internet Media Type (MIME)](https://www.iana.org/assignments/media-types/media-types.xhtml)<br>A commonly used subset of the entire MIME set of acceptable formats is [available for download on the MWDL website.](https://mwdl.org/docs/format_values.txt)|
 |DC Mapping|**[dcterms:format](http://purl.org/dc/terms/format)**|
 |MARC Mapping|856 subfield q|
-|MODS Mapping|internetMediaType|
+|MODS Mapping|[internetMediaType](https://www.loc.gov/standards/mods/mods-outline.html#physicalDescription)|
