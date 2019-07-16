@@ -1,6 +1,6 @@
 ## MARC mapping
 MARC tags are provided in each table to clarify the type of data contained in an element as well as to
-facilitate mapping data from Dublin Core records to MARC records.
+facilitate mapping data from MARC records to Dublin Core records.
 ## MODS mapping
 MODS tags are provided in each table to clarify the type of data contained in an element as well as to
 facilitate mapping data from MODS records to Dublin Core records.
