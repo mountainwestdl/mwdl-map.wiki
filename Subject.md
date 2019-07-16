@@ -1,11 +1,11 @@
 |Element Label|Subject|
 |:-----------|:---|
 |Definition|The topic of the resource.|
-|Required?|****Required****|
+|Required?|****Recommended****|
 |Repeatable?|Yes|
-|How to Use|Describe what the resource content is about, expressed in keywords, phrases, names, subject headings, or classification codes. Use a separate subject field for each different vocabulary and indicate the vocabulary in the label name ‐‐ e.g., SubjectLCSH or Subject (LCSH); subjectKW. To describe the nature of the original object, see the optional local _**genre**_ element table.|
+|How to Use|Describe what the resource content is about, expressed in keywords, phrases, names, subject headings, or classification codes.|
 |Refines/Refinement|None.| 
-|Schemes|Strongly recommended to use established controlled vocabularies such as:<br><ul><li>Library of Congress Subject Headings (LCSH)</li><li>[Art & Architecture Thesaurus (AAT)](http://www.getty.edu/research/conducting_research/vocabularies/aat/)</li><li>[Medical Subject Headings (MeSH)](http://www.nlm.nih.gov/mesh/meshhome.html)</li></ul>|
-|DC Mapping|**dcterms:subject**|
-|MARC Mapping|650, 600, 651, 610, 653|
-|MODS Mapping|650, 600, 651, 610, 653|
+|Schemes|Strongly recommended to use established controlled vocabularies such as:<br><ul><li>[Library of Congress Subject Headings (LCSH)](https://authorities.loc.gov/help/subj-auth.htm)</li><li>[Medical Subject Headings (MeSH)](http://www.nlm.nih.gov/mesh/meshhome.html)</li><li>[Library of Congress Name Authorities (LCNAF)](https://authorities.loc.gov/help/name-auth.htm)</li><li>Western Name Authority File (WNAF)</li><li>[Social Networks and Archival Context (SNAC)](https://snaccooperative.org/)</ul>|
+|DC Mapping|[dcterms:subject](http://purl.org/dc/elements/1.1/subject)|
+|MARC Mapping|600, 610, 650, 651, 653|
+|MODS Mapping|[subject](https://www.loc.gov/standards/mods/mods-outline.html#subject)|
