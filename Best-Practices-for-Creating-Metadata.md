@@ -5,12 +5,11 @@ facilitate mapping data from Dublin Core records to MARC records.
 MODS tags are provided in each table to clarify the type of data contained in an element as well as to
 facilitate mapping data from MODS records to Dublin Core records.
 ## Requirement status
-****Required****: Element must be included in record. There are seven required elements fields:  
+****Required****: Element must be included in record. There are six required elements fields:  
 * date
 * format
 * identifier
 * rights
-* subject
 * title
 * type
 
@@ -19,6 +18,7 @@ recommended fields:
 * conversionSpecifications
 * creator
 * description
+* subject
 
 ****Optional****:  Inclusion of element is up to the discretion of the collection manager
 
