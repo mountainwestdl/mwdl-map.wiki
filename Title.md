@@ -3,9 +3,9 @@
 |Definition|A name given to the resource.|
 |Required?|****Required****|
 |Repeatable?|No|
-|How to Use|Take title from digitized item when possible. Metadata creator may supply a title if none exists and does not need to put this supplied title in brackets.|
-|Refines/Refinement|Refinement: _**alternative**_| 
+|How to Use|Free-text. Use a concise, unique description of item. <br><br>If titles are not unique, disambiguation by numbering encouraged, ex: <br><br><ul><li>Woman Figure Skating, Shot 1</li><li>Woman Figure Skating, Shot 2</li></ul> (OLD: Take title from digitized item when possible. Metadata creator may supply a title if none exists and does not need to put this supplied title in brackets.)|
+|Refines/Refinement|Refinement: _**dcterms:alternative**_| 
 |Schemes|None|
-|DC Mapping|**dcterms:title**|
+|DC Mapping|[dcterms:title](http://purl.org/dc/terms/title)|
 |MARC Mapping|245 subfields a and b|
-|MODS Mapping||
+|MODS Mapping|[titleInfo:title](https://www.loc.gov/standards/mods/mods-outline.html#titleInfo)|
