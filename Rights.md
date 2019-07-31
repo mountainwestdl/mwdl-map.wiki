@@ -3,7 +3,8 @@
 |Definition|Information about rights held in and over the resource. Rights information includes a statement about various property rights associated with the resource, including intellectual property rights.|
 |Required?|****Required****|
 |Repeatable?|Yes|
-|How to Use|Use Rights to describe the copyright status of the access file, its copyright holder and contact information (if applicable), and physical ownership rights (if applicable). <br><br>See General Guidelines for Digital Metadata under “Copyright” for more information applicable to all types of rights.|
+|How to Use|Use Rights to describe the copyright status of the access file, best practices for this field will include an applicable URI from the linked rights schemes. Additional information such as copyright holder and contact information (if applicable), and physical ownership rights (if applicable) can be displayed in additional local field refinements. If it is not possible to use a creative commons or rightsstatement.org statement, a standardized string can also substitute.<br><br>
+See General Guidelines for Digital Metadata under “Copyright” for more information applicable to all types of rights.|
 |Refines/Refinement|Other specialized Dublin Core elements can refine rights but are not frequently used. These include:<br><ul><li>accessRights</li><li>license</li><li>rightsHolder</li></ul><br>Consult [DCMI Terms](http://www.dublincore.org/specifications/dublin-core/dcmi-terms/) for definitions| 
 |Schemes|[Rightsstatement.org](https://rightsstatements.org/en/)|
 |DC Mapping|**[dcterms:rights](http://purl.org/dc/terms/rights)**|
