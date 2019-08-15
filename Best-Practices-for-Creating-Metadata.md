@@ -49,7 +49,7 @@ New media types and applications are always emerging. If the resource format bei
 
 ## Notes on URIs in elements
 If a URI is included in an element, please position it last. For example: 
-* PlaceName, PlaceCounty, Country; http://thisistheplace.org
+* PlaceName, PlaceCounty, Country; http://hereitis.org
 * Don't steal this stuff.; http://rightsstatement.org/DSTS1-0
 
 ## Additional guidelines
