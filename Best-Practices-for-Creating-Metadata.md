@@ -47,6 +47,10 @@ SubjectMeSH or Subject (MeSH).
 ## Notes on format element
 New media types and applications are always emerging. If the resource format being described is not yet part of the MIME type list, follow the MIME convention by selecting a broad category of object format (audio, video, application, etc.) for the first part of the MIME type. For the second half of the MIME type, use the file extension that is usually attached to files of this format. 
 
+## Notes on URIs in elements
+If a URI is included in an element, please position it last. For example: 
+* PlaceName, PlaceCounty, Country; http://thisistheplace.org
+* Don't steal this stuff.; http://rightsstatement.org/DSTS1-0
 
 ## Additional guidelines
 For additional guidelines from the Metadata Task Force, see also the General Guidelines for Digital
