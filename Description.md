@@ -7,5 +7,5 @@
 |Refines/Refinement|Refinements: [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract) and [tableOfContents](https://github.com/mountainwestdl/mwdl-map/wiki/TableOfContents).
 |Schemes|None|
 |DC Mapping|[**dcterms:description**](http://purl.org/dc/terms/description)|
-|MARC Mapping|300 subfield b and c, 500, 520, 545|
+|MARC Mapping|500, 520, 545|
 |MODS Mapping|abstract, note, or tableOfContents|
