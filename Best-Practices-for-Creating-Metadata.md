@@ -46,6 +46,11 @@ SubjectMeSH or Subject (MeSH).
 ## Notes on format element
 New media types and applications are always emerging. If the resource format being described is not yet part of the MIME type list, follow the MIME convention by selecting a broad category of object format (audio, video, application, etc.) for the first part of the MIME type. For the second half of the MIME type, use the file extension that is usually attached to files of this format. 
 
+## Notes on local fields
+
+Some fields used locally may not be needed in an aggregated environment. Example:
+* transcription. 
+
 ## Additional guidelines
 For additional guidelines from the Metadata Task Force, see also the General Guidelines for Digital
 Metadata available on the Mountain West Digital Library website at http://mwdl.org.
