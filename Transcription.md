@@ -1,3 +1,4 @@
+**DEPRECATED**
 |Element Name|transcription|
 |:-----------|:---|
 |Label|Transcription|
