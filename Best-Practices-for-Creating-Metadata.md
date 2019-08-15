@@ -30,6 +30,7 @@ include:
 * tags needed for customized searching
 * natural language date fields to display unformatted dates
 * other optional Dublin Core elements such as audience or bibliographicCitation
+* transcription: this optional field may contain full-text data mapped from MARC:520 or transcribed by the metadata creator. This type of data can be quite voluminous, so consider carefully before mapping it to any harvestable field (such as description). 
 
 ### Use of the term “resource”
 This profile uses the term resource to refer to the digital resource provided for direct access by users
@@ -46,10 +47,6 @@ SubjectMeSH or Subject (MeSH).
 ## Notes on format element
 New media types and applications are always emerging. If the resource format being described is not yet part of the MIME type list, follow the MIME convention by selecting a broad category of object format (audio, video, application, etc.) for the first part of the MIME type. For the second half of the MIME type, use the file extension that is usually attached to files of this format. 
 
-## Notes on local fields
-
-Some fields used locally may not be needed in an aggregated environment. Example:
-* transcription. 
 
 ## Additional guidelines
 For additional guidelines from the Metadata Task Force, see also the General Guidelines for Digital
