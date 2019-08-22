@@ -7,10 +7,7 @@
 ## [Explanation of Table Components](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 
 ## Element Tables
-* [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
-* [alternative](https://github.com/mountainwestdl/mwdl-map/wiki/Alternative)
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
-* [conversionSpecifications](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
 * [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
@@ -27,7 +24,6 @@
 * [source](https://github.com/mountainwestdl/mwdl-map/wiki/Source)
 * [spatial](https://github.com/mountainwestdl/mwdl-map/wiki/Spatial)
 * [subject](https://github.com/mountainwestdl/mwdl-map/wiki/Subject)
-* [tableOfContents](https://github.com/mountainwestdl/mwdl-map/wiki/TableOfContents)
 * [temporal](https://github.com/mountainwestdl/mwdl-map/wiki/Temporal)
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [transcription](https://github.com/mountainwestdl/mwdl-map/wiki/Transcription)
