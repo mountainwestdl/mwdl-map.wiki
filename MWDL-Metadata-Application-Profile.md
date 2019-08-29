@@ -11,10 +11,7 @@ colleges, public libraries, museums, archives, historical societies, government 
 ### 2. [Best Practices for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
 ### 3. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 ### 4. Element Tables
-* [abstract](https://github.com/mountainwestdl/mwdl-map/wiki/Abstract)
-* [alternative](https://github.com/mountainwestdl/mwdl-map/wiki/Alternative)
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
-* [conversionSpecifications](https://github.com/mountainwestdl/mwdl-map/wiki/Conversion-Specification)
 * [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
@@ -31,7 +28,6 @@ colleges, public libraries, museums, archives, historical societies, government 
 * [source](https://github.com/mountainwestdl/mwdl-map/wiki/Source)
 * [spatial](https://github.com/mountainwestdl/mwdl-map/wiki/Spatial)
 * [subject](https://github.com/mountainwestdl/mwdl-map/wiki/Subject)
-* [tableOfContents](https://github.com/mountainwestdl/mwdl-map/wiki/TableofContents)
 * [temporal](https://github.com/mountainwestdl/mwdl-map/wiki/Temporal)
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [transcription](https://github.com/mountainwestdl/mwdl-map/wiki/Transcription)
