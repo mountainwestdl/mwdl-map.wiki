@@ -12,7 +12,6 @@ colleges, public libraries, museums, archives, historical societies, government 
 ### 3. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 ### 4. Element Tables
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
-* [coverage](https://github.com/mountainwestdl/mwdl-map/wiki/Coverage)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
 * [description](https://github.com/mountainwestdl/mwdl-map/wiki/Description)
