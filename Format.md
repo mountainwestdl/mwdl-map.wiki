@@ -1,6 +1,7 @@
 |Element Label|format|
 |:-----------|:---|
 |Definition|The file format of the digital resource.|
+|Describes|Digital object|
 |Required?|**Required**|
 |Repeatable?|Yes|
 |How to Use|Describe the file format of the resource using the Internet Media Type (MIME) scheme. <br><br>*Some examples*:<br>audio/mp4<br>image/jp2<br>application/pdf<br><br>Some digital objects may involve more than one format. For example, an oral history interview may consist of both an audio file (audio/mp4) and text transcription (application/pdf). In these cases, list both formats (audio/mp4; application/pdf;). <br><br>Optionally, collection managers may describe file size and/or duration using the more refined **[dcterms:extent](https://github.com/mountainwestdl/mwdl-map/wiki/Extent)** field.|
