@@ -1,8 +1,9 @@
 |Element Label|spatial|
 |:-----------|:---|
 |Definition|The spatial topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant.|
-|Is Field Required?|****Optional****|
-|Is Field Repeatable?|Yes|
+|Describes| |
+|Required?|****Optional****|
+|Repeatable?|Yes|
 |How to Use|Use to state the place or area that is described or represented by the resource, not the place where the resource was published. May name a place or specify geographic coordinates. A jurisdiction may be a named administrative entity or a geographic place to which the resource applies.|
 |Refines/Refinement|Refines _**coverage**_| 
 |Schemes|Use of a scheme is strongly recommended. Some possibilities:<br><ul><li>Library of Congress Subject Headings (LCSH)</li><li>[Thesaurus of Geographic Names (TGN)](http://www.getty.edu/research/conducting_research/vocabularies/tgn/)</li><li>[U.S. Geological Survey [USGS]](http://geonames.usgs.gov/)</li></ul><br>Prefer LCSH for place names when available.|
