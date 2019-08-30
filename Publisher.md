@@ -1,8 +1,9 @@
 |Element Label|Publisher|
 |:-----------|:---|
 |Definition|An entity responsible for making the resource available.|
-|Is Field Required?|****Optional****|
-|Is Field Repeatable?|Yes|
+|Describes|Original resource, Digital object|
+|Required?|****Optional****|
+|Repeatable?|Yes|
 |How to Use|Name of the entity that created or is providing access to the resource. A publisher may include a person, organization, or a service. <br/><br/>Recommend clarifying the role this entity played in making the resource available by adding a prefix such as Digitized by, Hosted by, or Published by. For example, Published by Utah State Historical Society; digitized by Merrill‐Cazier Library, Utah State University; hosted by J. Willard Marriott Library, University of Utah.|
 |Refines/Refinement|None.| 
 |Schemes|None|
