@@ -1,6 +1,7 @@
 |Element Label|rights|
 |:-----------|:---|
 |Definition|Information about rights held in and over the resource. Rights information includes a statement about various property rights associated with the resource, including intellectual property rights.|
+|Describes|Original resource|
 |Required?|****Required****|
 |Repeatable?|Yes|
 |How to Use|Use Rights to describe the copyright status of the access file. Best practices for this field will include an applicable URI from the linked rights schemes. <br><br>Additional information such as copyright holder and contact information (if applicable), and physical ownership rights (if applicable) can be displayed in additional local field refinements. If it is not possible to use a creative commons or rightsstatement.org statement, a standardized string can also substitute.<br><br>See General Guidelines for Digital Metadata under “Copyright” for more information applicable to all types of rights.|
