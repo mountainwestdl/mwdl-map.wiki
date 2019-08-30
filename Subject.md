@@ -1,6 +1,7 @@
 |Element Label|Subject|
 |:-----------|:---|
 |Definition|The topic of the resource.|
+|Describes|Original resource|
 |Required?|****Recommended****|
 |Repeatable?|Yes|
 |How to Use|Describe what the resource content is about, expressed in keywords, phrases, names, subject headings, or classification codes.|
