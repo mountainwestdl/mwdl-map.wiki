@@ -13,7 +13,6 @@
 * [description](https://github.com/mountainwestdl/mwdl-map/wiki/Description)
 * [extent](https://github.com/mountainwestdl/mwdl-map/wiki/Extent)
 * [format](https://github.com/mountainwestdl/mwdl-map/wiki/Format)
-* [genre](https://github.com/mountainwestdl/mwdl-map/wiki/Genre)
 * [identifier](https://github.com/mountainwestdl/mwdl-map/wiki/Identifier)
 * [isPartOf](https://github.com/mountainwestdl/mwdl-map/wiki/isPartOf)
 * [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
