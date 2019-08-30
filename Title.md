@@ -1,6 +1,7 @@
 |Element Label|title|
 |:-----------|:---|
 |Definition|An unambiguous word or phrase to identify the resource, either formal or derived.|
+|Describes|Digital object|
 |Required?|****Required****|
 |Repeatable?|No|
 |How to Use|Free-text. Use a concise, unique description of item. <br><br>If titles are not unique, disambiguation by numbering encouraged, ex: <br><br><ul><li>Woman Figure Skating, 1</li><li>Woman Figure Skating, 2</li></ul><br> See Best Practices Guidelines for recommendations on assigning titles.|
