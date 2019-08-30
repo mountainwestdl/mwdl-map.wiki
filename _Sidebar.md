@@ -17,6 +17,7 @@
 * [identifier](https://github.com/mountainwestdl/mwdl-map/wiki/Identifier)
 * [isPartOf](https://github.com/mountainwestdl/mwdl-map/wiki/isPartOf)
 * [language](https://github.com/mountainwestdl/mwdl-map/wiki/Language)
+* [medium](https://github.com/mountainwestdl/mwdl-map/wiki/Medium)
 * [publisher](https://github.com/mountainwestdl/mwdl-map/wiki/Publisher)
 * [relation](https://github.com/mountainwestdl/mwdl-map/wiki/Relation)
 * [rights](https://github.com/mountainwestdl/mwdl-map/wiki/Rights)
