@@ -15,7 +15,7 @@ facilitate mapping data from MODS records to Dublin Core records.
 
 ****Recommended****: If the data is known, we strongly encourage it be included in records. There are four
 recommended fields:
-* conversionSpecifications
+
 * creator
 * description
 * subject
