@@ -13,7 +13,7 @@ facilitate mapping data from MODS records to Dublin Core records.
 * title
 * type
 
-****Recommended****: If the data is known, we strongly encourage it be included in records. There are four
+****Recommended****: If the data is known, we strongly encourage it be included in records. There are three
 recommended fields:
 
 * creator
