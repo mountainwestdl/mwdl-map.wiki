@@ -1,6 +1,6 @@
 |Element Label|contributor|
 |:-----------|:---|
-|Definition|An entity responsible for making contributions to the resource.|
+|Definition|An entity responsible for making secondary contributions to the resource.|
 |Describes|Original resource|
 |Required?|Optional|
 |Repeatable?|Yes|
