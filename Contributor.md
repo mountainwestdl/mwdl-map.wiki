@@ -8,5 +8,5 @@
 |Refines/Refinement|| 
 |Schemes|<ul><li>[Library of Congress Name Authority File (LCNAF)](http://id.loc.gov/authorities/names.html)</li><li>[Western Name Authority File (WNAF)](https://exhibits.lib.utah.edu/s/wnaf/page/welcome)</li><li>[Social Networks and Archival Context (SNAC)](https://snaccooperative.org)</li></ul>|
 |DC Mapping|[dcterms:contributor](http://purl.org/dc/terms/contributor)|
-|MARC Mapping|700, 710, 711, 720 (Added Entry - Personal name, Corporate name, Conference name, Uncontrolled name). Enter the role in subfield e.|
+|MARC Mapping|700, 710, 711, 720 (Added Entry - Personal name, Corporate name, Conference name, Uncontrolled name).|
 |MODS Mapping|[name:namePart](https://www.loc.gov/standards/mods/mods-outline.html#name)|
