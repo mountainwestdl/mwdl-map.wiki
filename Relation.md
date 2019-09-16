@@ -1,7 +1,7 @@
 |Element Label|relation (Related Resources)|
 |:-----------|:---|
 |Definition|A related resource.|
-|Describes||
+|Describes|Original resource (?)|
 |Required?|****Optional****|
 |Repeatable?|Yes|
 |How to Use|Free-text.<br><br> MWDL harvests this element and displays it with the title "Related Resources" and the label of the refinement if any is used, for example:<br><br>**Related Resources**<br><br>Is part of: Register of Deaths<br><br>Is format of: Box 1 |
