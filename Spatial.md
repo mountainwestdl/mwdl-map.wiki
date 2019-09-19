@@ -1,7 +1,7 @@
 |Element Label|spatial|
 |:-----------|:---|
 |Definition|The spatial topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant.|
-|Describes| |
+|Describes|Original Resources|
 |Required?|****Optional****|
 |Repeatable?|Yes|
 |How to Use|Use to state the place or area that is described or represented by the resource, not the place where the resource was published. May name a place or specify geographic coordinates. A jurisdiction may be a named administrative entity or a geographic place to which the resource applies.|
