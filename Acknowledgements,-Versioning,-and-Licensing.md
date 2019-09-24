@@ -31,4 +31,4 @@ copy of this license, visit http://creativecommons.org/licenses/by/3.0/us/ or se
 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
 
 ## 5. Contact
-Comments may be sent to TBD....
+Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
