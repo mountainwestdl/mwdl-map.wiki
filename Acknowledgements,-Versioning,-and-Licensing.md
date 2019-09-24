@@ -30,5 +30,9 @@ be copied, distributed, transmitted, or adapted by others with proper attributio
 copy of this license, visit http://creativecommons.org/licenses/by/3.0/us/ or send a letter to Creative Commons,
 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
 
-## 5. Contact
+## 5. Acknowledgements
+
+[UBC](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template. 
+
+## 6. Contact
 Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
