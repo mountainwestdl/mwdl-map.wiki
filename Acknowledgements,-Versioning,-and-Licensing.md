@@ -18,7 +18,13 @@
 |3.0| 2019| MWDL Metadata Application Profile Taskforce | Significant overhaul of application profile.  <p>**Changes to element table structure**: Added "MODS mapping" and "Element Describes" to each element table; Changed definition in element table from "DC Definition" to "Element Definition"; Changed requirement levels to "Required," "Recommended," and "Optional"; <p>**Changes to Elements**: Changed name of genre element to be medium; removed abstract, alternativeTitle, conversionSpecifications, coverage, isPartOf, tableOfContents, and transcription;  Adjusted definitions, How to Use instructions, and/or schemas for contributor, creator, date, description, extent, format, identifier, language, publisher, relation, rights, source, spatial, subject, temporal, title, and type; <p>**Changes to Profile**: Removed Section IV: Parsed Preservation Elements about Master Archival Files (Optional)  |
 
 ## 3. Namespaces
-Information about namespaces is here
+The following namespaces are referenced in this document:
+* dc: http://purl.org/dc/elements/1.1/
+* dcterms: http://purl.org/dc/terms/
+* dcmitype: http://purl.org/dc/dcmitype/
+* gn: http://www.geonames.org/ontology#
+* mods: http://www.loc.gov/mods/v3
+
 
 ## 4. Licensing
 © 2019 Utah Academic Library Consortium. The Mountain West Digital Library is a program of the
