@@ -3,10 +3,19 @@
 ## 1. Metadata Application Profile Task Force (2019)
 |Name|Institution|Email|
 |----|-----------|-----|
-|Blah|Blah Blah Blah|Blah@Blah.org|
-|Blah|Blah Blah Blah|Blah@Blah.org|
-|Blah|Blah Blah Blah|Blah@Blah.org|
-|Blah|Blah Blah Blah|Blah@Blah.org|
+|Emily Boss|University of Nevada, Reno|eboss@unr.edu|
+|Lisa Chaufty|University of Utah, McKay Music Library|lisa.chaufty@utah.edu|
+|Marina Georgieva|University of Nevada, Las Vegas|marina.georgieva@unlv.edu|
+|Teresa Hebron|Mountain West Digital Library|teresa.hebron@mwdl.org|
+|Becky McKown|Brigham Young University|rebecca_mckown@byu.edu|
+|Darnelle Melvin|University of Nevada, Las Vegas|darnelle.melvin@unlv.edu|
+|Anna Neatrour|University of Utah, J. Willard Marriott Library|anna.neatrour@utah.edu|
+|Char Newbold|Utah State Library|cnewbold@utah.gov|
+|Cory Nimer|Brigham Young University|cory_nimer@byu.edu|
+|Andrea Payant|Utah State University|andrea.payant@usu.edu|
+|Gina Strack|Utah State Archives|gmstrack@utah.gov|
+|Rachel Jane Wittmann|University of Utah, J. Willard Marriott Library|rachel.wittmann@utah.edu|
+|Liz Woolcott|Utah State University|liz.woolcott@usu.edu|
 
 ## 2. Version History
 
@@ -27,18 +36,13 @@ The following namespaces are referenced in this document:
 
 
 ## 4. Licensing
-© 2019 Utah Academic Library Consortium. The Mountain West Digital Library is a program of the
-Utah Academic Library Consortium. This profile resides on the Mountain West Digital Library
-website at http://mwdl.org.  
+© 2019 Mountain West Digital Library. The Mountain West Digital Library is a membership program. 
 
-This work is licensed under the Creative Commons Attribution 3.0 United States License.  It may
-be copied, distributed, transmitted, or adapted by others with proper attribution.  To view a
-copy of this license, visit http://creativecommons.org/licenses/by/3.0/us/ or send a letter to Creative Commons,
-171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+<a rel="license" href="http://creativecommons.org/licenses/by/3.0/us/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/3.0/us/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/3.0/us/">Creative Commons Attribution 3.0 United States License</a>. 
 
 ## 5. Acknowledgements
 
-[UBC](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template. 
+The 2019 MAP Taskforce gratefully acknowledges [University of British Columbia](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template and the [DLF MWG-AIG Metadata Application Clearinghouse Project](https://dlfmetadataassessment.github.io/MetadataSpecsClearinghouse/). 
 
 ## 6. Contact
 Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
