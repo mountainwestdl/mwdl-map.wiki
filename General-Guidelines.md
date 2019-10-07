@@ -24,5 +24,71 @@ Each collection can have its own local field names. The "labels" indicated in th
 The entity primarily responsible for making the resource has to be mapped to "Creator" (dc:creator). But the local name can be what you want: "Creator", "Artist", "Author", "Photographer", etc. If relevant to your collection, you may create several fields mapped to "Creator".
 
 ## Identifier
-The value of the required field Identifier is the URI of the resource. This field is automatically created by your local system. You do not have to create this field and enter a value.
+The value of the required field [Identifier](https://github.com/mountainwestdl/mwdl-map/wiki/Identifier) is the URI of the resource. This field is automatically created by your local system. You do not have to create this field and enter a value.
 If you create additional Identifier fields in your collection, map them to "None", not to "Identifier". Only the automatically generated "reference URL" should be mapped to "Identifier".
+
+
+## No HTML tags within metadata
+
+Metadata should be kept free of tags and formatting codes as much as possible since it is shared as text via OAI with MWDL. Because it is not predictable how metadata will be used, crosswalked, or formatted at the harvesting end, it is advisable to keep it "clean" of any tags.
+
+## Date Fields
+When setting up the fields for your collection and starting to enter values, remember to treat Date fields differently. Here are some tips about configuring field properties and formatting dates.
+
+### Date Fields Setup
+You can establish several different kinds of dates, if you like. The MAP requires you to enter the Date as the original date of the original object. For a photo taken in 1922 and digitized in 2019, the date would be 1922.
+
+### Date Formatting
+
+Unsure how to format dates? 
+1. These formats are all compliant with the international standard for dates, ISO 8601.
+* yyyy
+* yyyy; yyyy; yyyy; yyyy [date ranges are converted to semicolon-separated list of single years]
+* yyyy-mm
+* yyyy-mm-dd
+2. Non-standard dates:  Label such non-standard dates appropriately. Examples:
+* BCE Date: 48 BCE;
+* BCE Date: 1000-800 BCE;
+* Date: 915 CE;
+* Date: 404-415 AD;
+* Hebrew Date: 5750;
+* Islamic Date: Hijri 1350;
+* Julian Date: 1849 AD;
+
+If a collection consists of both standard dates and non-standard dates, it is recommended to only set up the standardized date field for harvesting.
+
+## Copyright
+
+The Rights field in MWDL metadata records may contain information regarding copyright ownership or physical ownership. Physically owning something does not always mean copyright ownership. Making a digital version of a work also does not merit copyright protection because, according to the Bridgeman decision, http://www.law.cornell.edu/copyright/cases/36_FSupp2d_191.htm, it lacks sufficient original creativity (one of the tests to meet for copyright protection). For an explanation of the difference between copyright and physical ownership, see the following succinct overview:http://www.library.yale.edu/special_collections/copyright.html.
+
+### Do you have rights to the material you are adding to your digital collection?
+Copyright protects the creators of original literary, dramatic, musical, artistic, and certain other intellectual works (Title 17, U.S. Code). The protection extends to both published and unpublished material. "Section 106 of the 1976 Copyright Act generally gives the owner of copyright the exclusive right to do and to authorize others to do the following" (Copyright Basics, US Copyright Office):
+* To reproduce the work
+* To prepare derivative works
+* To distribute copies of the work
+* To perform the work publicly
+* To display the work publicly
+
+Use these questions as an initial guide:
+1. Are you the original creator/author?
+* If yes, then you are the rights holder.
+2. Did someone else create the work?
+* If so, then you are most likely not the rights holder.
+3. Did someone assign rights to you through a written assignment?
+* If yes, then you are the rights holder.
+
+If someone else created the work and did not assign rights to you, you will need to determine who the rights holder is. Determining a work's copyright status requires a bit of investigation, but there are many tools to assist with this.
+
+### Step 1: Research
+Research U.S. Copyright Office registration records, http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First. The catalog contains records from 1978 to the present. For works older than 1978, use Stanford's Copyright Renewal Database, http://collections.stanford.edu/copyrightrenewals/bin/page?forward=home. Search by author, creator, publisher, or title.
+### Step 2: Ask (if needed)
+If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "The Basics of Getting Permission" for more information at http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html.
+### Step 3: Use Public Domain Slider
+If there's not a record, check the Public Domain slider, http://librarycopyright.net/digitalslider/, to determine if it fits the criteria for public domain.
+### Sample Statements
+Once you've done some investigation and have an informed idea of the work's copyright status, consider using these sample copyright statements. The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
+
+
+
+
+
