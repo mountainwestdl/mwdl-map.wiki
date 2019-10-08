@@ -103,7 +103,8 @@ Material in the public domain. No restrictions on use. To purchase print copies 
 
 _OR_
 
-Rights: http://rightsstatements.org/vocab/InC-RUU/1.0/
+Rights: http://rightsstatements.org/vocab/NoC-US/1.0/
+
 accessRights: To purchase print copies or a high-resolution version of the image, see [URL for webpage describing how to order]
 
 
