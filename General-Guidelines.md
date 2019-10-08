@@ -61,7 +61,7 @@ If a collection consists of both standard dates and non-standard dates, it is re
 
 ## Copyright
 
-The Rights field in MWDL metadata records may contain information regarding copyright ownership or physical ownership. Physically owning something does not always mean copyright ownership. Making a digital version of a work also does not merit copyright protection because, according to [the Bridgeman decision](http://www.law.cornell.edu/copyright/cases/36_FSupp2d_191.htm), it lacks sufficient original creativity (one of the tests to meet for copyright protection). For an explanation of the difference between copyright and physical ownership, see the following succinct overview: http://www.library.yale.edu/special_collections/copyright.html.
+The Rights field in MWDL metadata records may contain information regarding copyright ownership or physical ownership. Physically owning something does not always mean copyright ownership. Making a digital version of a work also does not merit copyright protection because, according to [the Bridgeman decision](http://www.law.cornell.edu/copyright/cases/36_FSupp2d_191.htm), it lacks sufficient original creativity (one of the tests to meet for copyright protection). For an explanation of the difference between copyright and physical ownership, see the following succinct overview DO WE HAVE ANOTHER OVERVIEW? THIS IS DEAD: http://www.library.yale.edu/special_collections/copyright.html.
 
 ### Do you have rights to the material you are adding to your digital collection?
 Copyright protects the creators of original literary, dramatic, musical, artistic, and certain other intellectual works (Title 17, U.S. Code). The protection extends to both published and unpublished material. "Section 106 of the 1976 Copyright Act generally gives the owner of copyright the exclusive right to do and to authorize others to do the following" (Copyright Basics, US Copyright Office):
@@ -84,12 +84,27 @@ If someone else created the work and did not assign rights to you, you will need
 ### Step 1: Research
 Research [U.S. Copyright Office registration records](http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First). The catalog contains records from 1978 to the present. For works older than 1978, use [Stanford's Copyright Renewal Database](http://collections.stanford.edu/copyrightrenewals/bin/page?forward=home). Search by author, creator, publisher, or title.
 ### Step 2: Ask (if needed)
-If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "[The Basics of Getting Permission](http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html)" for more information at  or the [Fair Use Evaluator Tool](https://librarycopyright.net/resources/fairuse/index.php) . 
+If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "[The Basics of Getting Permission](http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html)" for more information or consult the [Fair Use Evaluator Tool](https://librarycopyright.net/resources/fairuse/index.php) . 
 ### Step 3: Use Public Domain Slider
-If there's not a record, check [the Public Domain slider]( <https://librarycopyright.net/resources/digitalslider/index.html), to determine if it fits the criteria for public domain.
+If there's not a record, check [the Public Domain slider](https://librarycopyright.net/resources/digitalslider/index.html), to determine if it fits the criteria for public domain.
 ### Sample Statements
-Once you've done some investigation and have an informed idea of the work's copyright status, consider using these sample copyright statements. The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
+Once you've done some investigation and have an informed idea of the work's copyright status, consult the standardized statements at [rightsstatements.org](https://rightsstatements.org/page/1.0/?language=en) to find the best match.
 
+MWDL strongly recommends using rightsstatements.org's standardized copyright statements. 
+
+The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
+
+DO WE WANT TO KEEP THE SAMPLE NON-STANDARD STATEMENTS THAT WOULD GO HERE?
+
+### Brief example
+Let's say a digital collection contains a digital copy of an original photograph taken in 1907. The photograph is likely in the public domain (check the Public Domain slider). In this case the digital reproduction of the original is not eligible for copyright protection because it lacks sufficient creativity/originality. The Rights field indicates that the photograph is in the public domain with a statement like "Material in the public domain. No restrictions on use." However, the library that digitized the photograph offers prints of it for a fee, so the Rights statement explains that users can order copies of the digital image for a fee and provides a link to an order form and pricing information. The resulting statement looks like this:
+
+Material in the public domain. No restrictions on use. To purchase print copies or a high-resolution version of the image, see [URL for webpage describing how to order].
+
+_OR_
+
+Rights: http://rightsstatements.org/vocab/InC-RUU/1.0/
+accessRights: To purchase print copies or a high-resolution version of the image, see [URL for webpage describing how to order]
 
 
 
