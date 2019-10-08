@@ -61,7 +61,7 @@ For example:
 
 ## Geospatial Metadata
 
-It is recommended that the MWDL partners use the GeoNames.org database as the primary recommended controlled vocabulary to create a geospatial metadata. In addition, geospatial metadata should present in a hierarchy from smallest entity to largest, with the hierarchy split by commas. Semi-colons should only be used to indicate separate and distinct places within the same geospatial field. Below is Salt Lake City as an example: 
+It is recommended that the MWDL partners use the [GeoNames.org database](https://www.geonames.org) as the primary recommended controlled vocabulary to create a geospatial metadata. In addition, geospatial metadata should present in a hierarchy from smallest entity to largest, with the hierarchy split by commas. Semi-colons should only be used to indicate separate and distinct places within the same geospatial field. Below is Salt Lake City as an example: 
 
 * Salt Lake City, Salt Lake County, Utah, United States
 
@@ -87,8 +87,7 @@ There is extensive supplemental documentation on the best practices for geospati
 
 
 ## Additional guidelines
-For additional guidelines from the Metadata Task Force, see also the General Guidelines for Digital
-Metadata available [BLAH].
+For additional guidelines from the Metadata Task Force, see also the [General Guidelines](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines).
 
 
 
