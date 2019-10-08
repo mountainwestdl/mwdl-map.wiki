@@ -9,4 +9,4 @@
 |Schemes|None|
 |DC Mapping|[dcterms:extent](http://purl.org/dc/terms/extent)|
 |MARC Mapping|347## subfield c or 856 subfield s|
-|MODS Mapping|None|
+|MODS Mapping|[physicalDescription/extent](https://www.loc.gov/standards/mods/mods-outline.html#physicalDescription)|
