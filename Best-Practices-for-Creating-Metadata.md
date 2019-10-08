@@ -49,6 +49,10 @@ If a Uniform Resource Identifier (URI) is included in an element such as spatial
 * Savage, C. R. (Charles Roscoe), 1832-1909, http://id.loc.gov/authorities/names/n84131226
 * Jelesnik, Eugene, 1914-1999, http://n2t.net/ark:/99166/w6902z0z
 
+## Notes on Title element
+
+Take title from digitized item when possible. Metadata creator may supply a title if none exists and does not need to put this supplied title in brackets. For further guidance on devised titles, consult the [Describing Archives: A Content Standard (DACS) on title creation](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title). 
+
 ## Rights
 
 Rights statements are a required field for MWDL and items harvested into DPLA. We strongly recommend the use of standardized rights statements as articulated on https://rightsstatements.org/en/. Usage of rights statements in metadata records should consist of a URL representing the applicable rights statement. Additional licenses such as Creative Commons can be used when applicable. Alternatively, a text-based rights statement can be used. Additional information about rights for the digital object such as copyright date or information about the holder of copyright can be placed in an additional rights field such as RightsHolder (http://purl.org/dc/terms/rightsHolder) or AccessRights (http://purl.org/dc/terms/accessRights). As a best practice, consult your institution’s legal department for assistance in creating the appropriate rights statement.
