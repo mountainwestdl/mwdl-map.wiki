@@ -2,7 +2,7 @@
 
 The Guidelines below were developed by the Metadata Task Force of the Utah Academic Library Consortium Digitization Committee in 2010-2011 as part of the revision of the MWDL Dublin Core Application Profile and revised in 2019 by the MWDL Metadata Application Profile Revision Taskforce. The Guidelines represent the current understanding of the Task Force and are subject to change. The Guidelines were developed to enhance the interoperability of digital collections within the Mountain West Digital Library.
 
-To reference this document, please point to "the General Guidelines for Digital Metadata posted on Mountain West Digital Library MAP at [HERE].
+To reference this document, please point to "the MWDL General Guidelines for Digital Metadata" at <https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines>.
 
 Please contact Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Guidelines”  if you have corrections or additions to these Guidelines.
 
@@ -13,7 +13,9 @@ Please contact Mountain West Digital Library at mountainwestdl@gmail.com with th
 * You can view exactly what the MWDL harvester and other Open Archives Initiative (OAI) harvesters can retrieve from your digital assets management system by requesting the OAI stream via queries in a Web browser. Instructions for doing this are on the MWDL website page on [Open Archives Initiative (OAI) Queries](https://mwdl.org/getinvolved/oai_queries.php). You can test compliance of your metadata by using the [MWDL OAI Metadata Audit Tool](https://mwdlmetadata.tools.lib.utah.edu/).
 
 ## Placeholder Data in Required Fields
-It may happen that information necessary for required fields is not yet known or not yet included when a collection is first uploaded, or even published. In such a case, enter a placeholder to both fulfill the entry requirement and be able to find records for follow-up. The recommended placeholder is the word "Pending". Example:
+It may happen that information necessary for required fields is not yet known or not yet included when a collection is first uploaded, or even published. In such a case, enter a placeholder to both fulfill the entry requirement and be able to find records for follow-up. The recommended placeholder is the word "Pending". 
+
+**Example**:
 
 Subject: Pending 
 
