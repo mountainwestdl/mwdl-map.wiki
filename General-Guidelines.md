@@ -61,7 +61,7 @@ If a collection consists of both standard dates and non-standard dates, it is re
 
 ## Copyright
 
-The Rights field in MWDL metadata records may contain information regarding copyright ownership or physical ownership. Physically owning something does not always mean copyright ownership. Making a digital version of a work also does not merit copyright protection because, according to the Bridgeman decision, http://www.law.cornell.edu/copyright/cases/36_FSupp2d_191.htm, it lacks sufficient original creativity (one of the tests to meet for copyright protection). For an explanation of the difference between copyright and physical ownership, see the following succinct overview:http://www.library.yale.edu/special_collections/copyright.html.
+The Rights field in MWDL metadata records may contain information regarding copyright ownership or physical ownership. Physically owning something does not always mean copyright ownership. Making a digital version of a work also does not merit copyright protection because, according to [the Bridgeman decision](http://www.law.cornell.edu/copyright/cases/36_FSupp2d_191.htm), it lacks sufficient original creativity (one of the tests to meet for copyright protection). For an explanation of the difference between copyright and physical ownership, see the following succinct overview: http://www.library.yale.edu/special_collections/copyright.html.
 
 ### Do you have rights to the material you are adding to your digital collection?
 Copyright protects the creators of original literary, dramatic, musical, artistic, and certain other intellectual works (Title 17, U.S. Code). The protection extends to both published and unpublished material. "Section 106 of the 1976 Copyright Act generally gives the owner of copyright the exclusive right to do and to authorize others to do the following" (Copyright Basics, US Copyright Office):
@@ -82,11 +82,11 @@ Use these questions as an initial guide:
 If someone else created the work and did not assign rights to you, you will need to determine who the rights holder is. Determining a work's copyright status requires a bit of investigation, but there are many tools to assist with this.
 
 ### Step 1: Research
-Research U.S. Copyright Office registration records, http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First. The catalog contains records from 1978 to the present. For works older than 1978, use Stanford's Copyright Renewal Database, http://collections.stanford.edu/copyrightrenewals/bin/page?forward=home. Search by author, creator, publisher, or title.
+Research [U.S. Copyright Office registration records](http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First). The catalog contains records from 1978 to the present. For works older than 1978, use [Stanford's Copyright Renewal Database](http://collections.stanford.edu/copyrightrenewals/bin/page?forward=home). Search by author, creator, publisher, or title.
 ### Step 2: Ask (if needed)
-If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "The Basics of Getting Permission" for more information at http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html or the Fair Use Evaluator Tool <https://librarycopyright.net/resources/fairuse/index.php> . 
+If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "[The Basics of Getting Permission](http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html)" for more information at  or the [Fair Use Evaluator Tool](https://librarycopyright.net/resources/fairuse/index.php) . 
 ### Step 3: Use Public Domain Slider
-If there's not a record, check the Public Domain slider, <https://librarycopyright.net/resources/digitalslider/index.html>, to determine if it fits the criteria for public domain.
+If there's not a record, check [the Public Domain slider]( <https://librarycopyright.net/resources/digitalslider/index.html), to determine if it fits the criteria for public domain.
 ### Sample Statements
 Once you've done some investigation and have an informed idea of the work's copyright status, consider using these sample copyright statements. The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
 
