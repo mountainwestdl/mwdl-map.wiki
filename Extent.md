@@ -8,5 +8,5 @@
 |Refines/Refinement|Refines ***[dcterms:format](https://github.com/mountainwestdl/mwdl-map/wiki/Format)***| 
 |Schemes|None|
 |DC Mapping|[dcterms:extent](http://purl.org/dc/terms/extent)|
-|MARC Mapping|347## subfield c|
+|MARC Mapping|347## subfield c or 856 subfield s|
 |MODS Mapping|None|
