@@ -8,5 +8,5 @@
 |Refines/Refinement|None| 
 |Schemes|None. Refer to local DAMS documentation|
 |DC Mapping|[dcterms:identifier](http://purl.org/dc/terms/identifier)|
-|MARC Mapping||
+|MARC Mapping|347 subfield 1 or 856 subfield u|
 |MODS Mapping|[identifier](https://www.loc.gov/standards/mods/mods-outline.html#identifier)|
