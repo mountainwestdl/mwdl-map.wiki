@@ -6,7 +6,7 @@ To reference this document, please point to “Best Practices” posted on the M
 Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
 
 ## Requirement status
-****Required****: Element must be included in record. There are six required elements fields:  
+****Required****: Element must be included in record. There are six required elements:  
 * date
 * format
 * identifier
@@ -15,7 +15,7 @@ Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com
 * type
 
 ****Recommended****: If the data is known, we strongly encourage it be included in records. There are three
-recommended fields:
+recommended elements:
 
 * creator
 * description
