@@ -84,9 +84,9 @@ If someone else created the work and did not assign rights to you, you will need
 ### Step 1: Research
 Research U.S. Copyright Office registration records, http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First. The catalog contains records from 1978 to the present. For works older than 1978, use Stanford's Copyright Renewal Database, http://collections.stanford.edu/copyrightrenewals/bin/page?forward=home. Search by author, creator, publisher, or title.
 ### Step 2: Ask (if needed)
-If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "The Basics of Getting Permission" for more information at http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html.
+If you find a record, it usually means there's a rights holder and that entity (not necessarily the library) should be listed as the copyright holder and you may need to consider getting permission to digitize. See "The Basics of Getting Permission" for more information at http://fairuse.stanford.edu/Copyright_and_Fair_Use_Overview/chapter1/1-b.html or the Fair Use Evaluator Tool <https://librarycopyright.net/resources/fairuse/index.php> . 
 ### Step 3: Use Public Domain Slider
-If there's not a record, check the Public Domain slider, http://librarycopyright.net/digitalslider/, to determine if it fits the criteria for public domain.
+If there's not a record, check the Public Domain slider, <https://librarycopyright.net/resources/digitalslider/index.html>, to determine if it fits the criteria for public domain.
 ### Sample Statements
 Once you've done some investigation and have an informed idea of the work's copyright status, consider using these sample copyright statements. The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
 
