@@ -1,6 +1,6 @@
 |Element Label|format|
 |:-----------|:---|
-|Definition|The file format of the digital resource.|
+|Definition|The file format of the digital resource|
 |Describes|Digital object|
 |Required?|Required|
 |Repeatable?|Yes|
