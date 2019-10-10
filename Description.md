@@ -9,4 +9,4 @@
 |Schemes|None|
 |DC Mapping|[**dcterms:description**](http://purl.org/dc/terms/description)|
 |MARC Mapping|500, 520, 545|
-|MODS Mapping|abstract, note, or tableOfContents|
+|MODS Mapping|[abstract](https://www.loc.gov/standards/mods/userguide/abstract.html), [note](https://www.loc.gov/standards/mods/userguide/note.html), or [tableOfContents](https://www.loc.gov/standards/mods/userguide/tableofcontents.html)|
