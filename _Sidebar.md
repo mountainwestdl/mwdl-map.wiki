@@ -6,8 +6,6 @@
 
 ## [Explanation of Table Components](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 
-## [General Guidelines for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
-
 ## Element Tables
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
@@ -28,4 +26,5 @@
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
+## [General Guidelines for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
 
