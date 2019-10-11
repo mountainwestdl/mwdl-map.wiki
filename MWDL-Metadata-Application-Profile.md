@@ -30,6 +30,4 @@ colleges, public libraries, museums, archives, historical societies, government 
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
-
-
-
+### 5. [General Guidelines for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
