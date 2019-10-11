@@ -9,4 +9,4 @@
 |Schemes|None|
 |DC Mapping|[dcterms:publisher](http://purl.org/dc/terms/publisher)|
 |MARC Mapping|260 subfield b (if born digital) or 533 subfield c (if reformatted)|
-|MODS Mapping|[originInfo:publisher](https://www.loc.gov/standards/mods/userguide/origininfo.html#publisher|
+|MODS Mapping|[originInfo:publisher](https://www.loc.gov/standards/mods/userguide/origininfo.html#publisher)|
