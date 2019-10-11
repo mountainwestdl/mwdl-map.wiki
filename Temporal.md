@@ -9,4 +9,4 @@
 |Schemes|None|
 |DC Mapping|[dcterms:temporal](http://purl.org/dc/terms/temporal)|
 |MARC Mapping|None|
-|MODS Mapping|[subject:temporal](https://www.loc.gov/standards/mods/mods-outline.html#subject)|
+|MODS Mapping|[subject:temporal](https://www.loc.gov/standards/mods/userguide/subject.html#temporal)|
