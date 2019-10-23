@@ -3,7 +3,7 @@
 |Element Label|The unique name given to the element|
 |:-----------|:----------------------------------------------------------------------------------------------|
 |Element Definition|Explanation of the nature of the element  |
-|Element Describes|Indicates whether the element describes the Original resource or the Digital Object|
+|Element Describes|Indicates whether the element describes the original resource or the digital object|
 |Is Element Required?|Indicates the extent to which this field is required in a record:<br> <ul><li>***Required***: Field must be included in record.</li></ul>  <ul><li>***Recommended***: Strongly recommend inclusion of this field.</li></ul>   <ul><li>***Optional***: Inclusion of field is up to the discretion of the collection manager.</li></ul>|
 |Is Element Repeatable?|“**No**” indicates a field may occur just once in a single record. “**Yes**” indicates a field may appear multiple times in a single record.|
 |How to Use|Guidelines for what to put into an element and how to enter the data.|
