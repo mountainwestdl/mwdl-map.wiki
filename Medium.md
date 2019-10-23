@@ -8,5 +8,5 @@
 |Refines/Refinement|[dc:format](http://purl.org/dc/terms/format)| 
 |Schemes|Strongly recommended using established controlled vocabularies such as:<br><br><ul><li>[Art and Architecture Thesaurus (AAT)](http://www.getty.edu/research/conducting_research/vocabularies/aat/)</li><li>[Thesaurus for Graphic Materials (TGM)](http://www.loc.gov/pictures/collection/tgm/)</li><li>[Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT)](https://www.loc.gov/aba/publications/FreeLCGFT/freelcgft.html)</li></ul> <br>A commonly used subset of AAT and TGM genre terms is available on the MWDL website.|
 |DC Mapping|[dcterms:medium](http://purl.org/dc/terms/medium)|
-|MARC Mapping|655 #7 subfield a (Index Term‐‐Genre/Form) plus subfield 2=local (for DCMI Type); =gmgpc (for Thesaurus for Graphic Materials); =aat (for Art & Architecture Thesaurus); =lcgft (Library of Congress Genre/Form Terms for Library and Archival Materials).|
+|MARC Mapping|655 #7 subfield a (Index Term‐‐Genre/Form) plus subfield 2=local (for DCMI Type); =gmgpc (for Thesaurus for Graphic Materials); =aat (for Art & Architecture Thesaurus); =lcgft (Library of Congress Genre/Form Terms for Library and Archival Materials)|
 |MODS Mapping|[physicalDescription:form](https://www.loc.gov/standards/mods/userguide/physicaldescription.html#form), attribute:type|
