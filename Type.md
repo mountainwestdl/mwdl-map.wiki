@@ -1,6 +1,6 @@
 |Element Label|type|
 |:-----------|:---|
-|Definition|The nature or genre of the resource.|
+|Definition|The nature or genre of the resource|
 |Describes|Digital resource|
 |Required|Required|
 |Repeatable|Yes|
