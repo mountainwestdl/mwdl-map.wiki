@@ -1,6 +1,6 @@
 |Element Label|temporal|
 |:-----------|:---|
-|Definition|The time period covered by resource.|
+|Definition|The time period covered by resource|
 |Describes| Original resource|
 |Required|Optional|
 |Repeatable|Yes|
