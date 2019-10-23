@@ -1,6 +1,6 @@
 |Element Label|spatial (Display label: Location)|
 |:-----------|:---|
-|Definition|The spatial topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant.|
+|Definition|The spatial topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant|
 |Describes|Original Resource, Digital Object|
 |Required|Optional|
 |Repeatable|Yes|
