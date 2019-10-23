@@ -32,7 +32,7 @@ include:
 * other optional Dublin Core elements such as audience or bibliographicCitation
 * transcription: this optional field may contain full-text data mapped from MARC:520 or transcribed by the metadata creator. 
 
-## Use of the term “resource”
+## Use of the term resource
 This profile uses the term resource to refer to the digital resource provided for direct access by users
 and described by the metadata record. This resource may be a born‐digital object, a digital object
 converted from another digital format, or a digital object converted from a non‐digital format such
@@ -49,7 +49,7 @@ If a Uniform Resource Identifier (URI) is included in an element such as spatial
 * Savage, C. R. (Charles Roscoe), 1832-1909, http://id.loc.gov/authorities/names/n84131226
 * Jelesnik, Eugene, 1914-1999, http://n2t.net/ark:/99166/w6902z0z
 
-## Notes on Title element
+## Notes on title element
 
 Take title from digitized item when possible. Metadata creator may supply a title if none exists and does not need to put this supplied title in brackets. For further guidance on devised titles, consult the [Describing Archives: A Content Standard (DACS) on title creation](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title). 
 
