@@ -1,6 +1,6 @@
 |Element Label|publisher|
 |:-----------|:---|
-|Definition|An entity responsible for making the resource available.|
+|Definition|An entity responsible for making the resource available|
 |Describes|Original resource, Digital object|
 |Required|Optional|
 |Repeatable|Yes|
