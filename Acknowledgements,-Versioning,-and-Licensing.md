@@ -4,17 +4,17 @@
 |Name|Institution|Email|
 |----|-----------|-----|
 |Emily Boss|University of Nevada, Reno|eboss@unr.edu|
-|Lisa Chaufty|University of Utah, McKay Music Library|lisa.chaufty@utah.edu|
+|Lisa Chaufty|University of Utah|lisa.chaufty@utah.edu|
 |Marina Georgieva|University of Nevada, Las Vegas|marina.georgieva@unlv.edu|
 |Teresa Hebron|Mountain West Digital Library|teresa.hebron@mwdl.org|
 |Becky McKown|Brigham Young University|rebecca_mckown@byu.edu|
 |Darnelle Melvin|University of Nevada, Las Vegas|darnelle.melvin@unlv.edu|
-|Anna Neatrour|University of Utah, J. Willard Marriott Library|anna.neatrour@utah.edu|
+|Anna Neatrour|University of Utah|anna.neatrour@utah.edu|
 |Char Newbold|Utah State Library|cnewbold@utah.gov|
 |Cory Nimer|Brigham Young University|cory_nimer@byu.edu|
 |Andrea Payant|Utah State University|andrea.payant@usu.edu|
-|Gina Strack|Utah State Archives|gmstrack@utah.gov|
-|Rachel Jane Wittmann|University of Utah, J. Willard Marriott Library|rachel.wittmann@utah.edu|
+|Gina Strack|Utah State Archives and Records Service|gmstrack@utah.gov|
+|Rachel Jane Wittmann|University of Utah|rachel.wittmann@utah.edu|
 |Liz Woolcott|Utah State University|liz.woolcott@usu.edu|
 
 ## 2. Version History
