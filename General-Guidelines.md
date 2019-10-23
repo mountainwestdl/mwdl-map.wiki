@@ -92,9 +92,21 @@ Once you've done some investigation and have an informed idea of the work's copy
 
 MWDL strongly recommends using rightsstatements.org's standardized copyright statements. 
 
-The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace underlined text with applicable local information.
+The sample statements below also include wording in the case of unknown copyright status. In the sample wordings below, replace italicized text with applicable local information.
 
-DO WE WANT TO KEEP THE SAMPLE NON-STANDARD STATEMENTS THAT WOULD GO HERE?
+**For copyrighted works with all rights reserved**:
+© _Personal/Corporate name, year, email/web address (if available)_. Transmission or reproduction of materials protected by copyright beyond that allowed by fair use requires the written permission of the copyright owners. Works not in the public domain cannot be commercially exploited without permission of the copyright owner. Responsibility for any use rests exclusively with the user.
+
+**For copyrighted works with some permission built-in (Creative Commons)**:
+
+© _Personal/Corporate name, year, email/web address (if available)_. Use of this file is allowed in accordance with the Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License; http://creativecommons.org/licenses/by-nc-nd/3.0/us/
+
+**For public domain works**:
+Material in the public domain. No restrictions on use. If you wish to purchase print copies or a high-resolution version of the image, see [local site].
+
+**For works where copyright status is unknown**:
+Copyright status unknown. Some material in these collections may be protected by the U.S. Copyright Law (Title 17, U.S.C.). In addition, the reproduction and/or commercial use of some materials may be restricted by gift or purchase agreements, donor restrictions, privacy and publicity rights, licensing agreements, and/or trademark rights. Distribution or reproduction of materials protected by copyright beyond that allowed by fair use requires the written permission of the copyright owners. To the extent that restrictions other than copyright apply, permission for distribution or reproduction from the applicable rights holder is also required. Responsibility for obtaining permissions and for any use rests exclusively with the user.
+
 
 ### Brief example
 Let's say a digital collection contains a digital copy of an original photograph taken in 1907. The photograph is likely in the public domain (check the Public Domain slider). In this case the digital reproduction of the original is not eligible for copyright protection because it lacks sufficient creativity/originality. The Rights field indicates that the photograph is in the public domain with a statement like "Material in the public domain. No restrictions on use." However, the library that digitized the photograph offers prints of it for a fee, so the Rights statement explains that users can order copies of the digital image for a fee and provides a link to an order form and pricing information. The resulting statement looks like this:
