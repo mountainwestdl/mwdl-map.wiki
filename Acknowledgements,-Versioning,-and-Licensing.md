@@ -43,6 +43,3 @@ The following namespaces are referenced in this document:
 ## 5. Acknowledgements
 
 The 2019 MAP Taskforce gratefully acknowledges [University of British Columbia](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template and the [DLF MWG-AIG Metadata Application Clearinghouse Project](https://dlfmetadataassessment.github.io/MetadataSpecsClearinghouse/). 
-
-## 6. Contact
-Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
