@@ -10,9 +10,10 @@ MWDL collection managers and metadata creators use this application profile to g
 
 ## Table of Contents
 ### 1. [Acknowledgments, Versioning, and Licensing](https://github.com/mountainwestdl/mwdl-map/wiki/Acknowledgements,-Versioning,-and-Licensing)
-### 2. [Best Practices for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
-### 3. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
-### 4. Element Tables
+### 2. [Best Practices](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
+### 3. [General Guidelines](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
+### 4. [Explanation of Element Tables](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
+### 5. Element Tables
 * [contributor](https://github.com/mountainwestdl/mwdl-map/wiki/Contributor)
 * [creator](https://github.com/mountainwestdl/mwdl-map/wiki/Creator)
 * [date](https://github.com/mountainwestdl/mwdl-map/wiki/Date)
@@ -32,4 +33,4 @@ MWDL collection managers and metadata creators use this application profile to g
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
-### 5. [General Guidelines for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
+
