@@ -1,6 +1,6 @@
 |Element Label|description|
 |:-----------|:---|
-|Definition|A summary of the intellectual content of the resource.|
+|Definition|A summary of the intellectual content of the resource|
 |Describes|Original resource|
 |Required|Recommended|
 |Repeatable|Yes|
