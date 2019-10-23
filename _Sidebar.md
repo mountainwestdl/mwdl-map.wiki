@@ -2,7 +2,10 @@
 
 ## [Acknowledgements, Versioning, and Licensing](https://github.com/mountainwestdl/mwdl-map/wiki/Acknowledgements,-Versioning,-and-Licensing)
 
-## [Best Practices for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
+## [Best Practices](https://github.com/mountainwestdl/mwdl-map/wiki/Best-Practices-for-Creating-Metadata)
+
+## [General Guidelines](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
+
 
 ## [Explanation of Table Components](https://github.com/mountainwestdl/mwdl-map/wiki/Explanation-of-Table-Components)
 
@@ -26,5 +29,4 @@
 * [title](https://github.com/mountainwestdl/mwdl-map/wiki/Title)
 * [type](https://github.com/mountainwestdl/mwdl-map/wiki/Type)
 
-## [General Guidelines for Creating Metadata](https://github.com/mountainwestdl/mwdl-map/wiki/General-Guidelines)
 
