@@ -1,1 +1,1 @@
-Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback" or [open a new issue](https://github.com/mountainwestdl/mwdl-map/issues/new). 
+Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback" or log into GitHub to [open a new issue](https://github.com/mountainwestdl/mwdl-map/issues/new). Issues will be reviewed and processed annually in December by the MWDL MAP Taskforce. 
