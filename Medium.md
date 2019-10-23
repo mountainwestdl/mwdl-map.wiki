@@ -1,6 +1,6 @@
 |Element Label|medium|
 |:-----------|:---|
-|Definition|The material or physical carrier of the original resource.|
+|Definition|The material or physical carrier of the original resource|
 |Describes|Original resource|
 |Required|Optional|
 |Repeatable|Yes|
