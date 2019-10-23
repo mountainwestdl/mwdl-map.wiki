@@ -3,7 +3,9 @@
 ## Version 3 (2019)
 
 The Mountain West Digital Library (MWDL) provides a portal (https://mwdl.org) to digital resources in universities, 
-colleges, public libraries, museums, archives, historical societies, government agencies, and other entities in Utah, Nevada, and other parts of the U.S. West. MWDL collection managers and metadata creators use this application profile to guide creation of new metadata records.  
+colleges, public libraries, museums, archives, historical societies, government agencies, and other entities in Utah, Nevada, and other parts of the Western United States. 
+
+MWDL collection managers and metadata creators use this application profile to guide creation of new metadata records.  
 
 
 ## Table of Contents
