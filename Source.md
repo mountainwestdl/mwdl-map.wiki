@@ -1,6 +1,6 @@
 |Element Label|source|
 |:-----------|:---|
-|Definition|A related resource from which the described resource is derived.|
+|Definition|A related resource from which the described resource is derived|
 |Describes|Original resource|
 |Required|Optional|
 |Repeatable|Yes|
