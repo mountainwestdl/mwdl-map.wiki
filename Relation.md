@@ -1,6 +1,6 @@
 |Element Label|relation (display label: Related Resources)|
 |:-----------|:---|
-|Definition|A related resource.|
+|Definition|A related resource|
 |Describes|Original resource, Digital Object|
 |Required|Optional|
 |Repeatable|Yes|
