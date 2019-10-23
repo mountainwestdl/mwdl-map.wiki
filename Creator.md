@@ -1,6 +1,6 @@
 |Element Label|creator|
 |:-----------|:---|
-|Definition|An entity primarily responsible for making the resource.|
+|Definition|An entity primarily responsible for making the resource|
 |Describes|Original resource|
 |Required|Recommended|
 |Repeatable|Yes|
