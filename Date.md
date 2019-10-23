@@ -1,6 +1,6 @@
 |Element Label|date (display label: Creation Date)|
 |:-----------|:---|
-|Definition| The date, point or period of time when the resource described was first created, published or released.|
+|Definition| The date, point or period of time when the resource described was first created, published or released|
 |Describes|Original resource|
 |Required|Required|
 |Repeatable|No|
