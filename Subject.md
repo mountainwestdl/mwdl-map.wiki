@@ -1,6 +1,6 @@
 |Element Label|Subject|
 |:-----------|:---|
-|Definition|The topic of the resource.|
+|Definition|The topic of the resource|
 |Describes|Original resource|
 |Required|Recommended|
 |Repeatable|Yes|
