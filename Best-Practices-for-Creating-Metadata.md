@@ -3,8 +3,6 @@ The Best Practices below were developed by the Mountain West Digital Library Met
 
 To reference this document, please point to “Best Practices” posted on the Mountain West Digital Library website at https://mwdl.org.
 
-Email your thoughts to Mountain West Digital Library at mountainwestdl@gmail.com with the subject "MWDL Metadata Application Profile Feedback".
-
 ## Requirement status
 ****Required****: Element must be included in record. There are six required elements:  
 * date
