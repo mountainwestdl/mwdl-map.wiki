@@ -1,6 +1,6 @@
 |Element Label|title|
 |:-----------|:---|
-|Definition|An unambiguous word or phrase to identify the resource, either formal or derived.|
+|Definition|An unambiguous word or phrase to identify the resource, either formal or derived|
 |Describes|Digital object|
 |Required|Required|
 |Repeatable|No|
