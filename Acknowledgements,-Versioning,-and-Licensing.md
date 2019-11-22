@@ -42,4 +42,4 @@ The following namespaces are referenced in this document:
 
 ## 5. Acknowledgements
 
-The 2019 MAP Taskforce gratefully acknowledges [University of British Columbia](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template, the [DLF MWG-AIG Metadata Application Clearinghouse Project](https://dlfmetadataassessment.github.io/MetadataSpecsClearinghouse/), and Allyson Mower for review of Copyright General Guidelines. 
+The 2019 MAP Taskforce gratefully acknowledges [University of British Columbia](https://github.com/ubc-library/metadata-application-profile/wiki) for their Github Wiki template, the [DLF MWG-AIG Metadata Application Clearinghouse Project](https://dlfmetadataassessment.github.io/MetadataSpecsClearinghouse/), and Allyson Mower (University of Utah) for review of Copyright General Guidelines. 
