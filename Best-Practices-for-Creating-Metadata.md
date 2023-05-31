@@ -81,7 +81,7 @@ If a partner would like to include latitude and longitude data, it should be lis
 
 There is extensive supplemental documentation on the best practices for geospatial metadata creation in the Mountain West Digital Library. 
 
-* [Best practices in geospatial metadata creation for MWDL Cultural Heritage Digital Repositories.](https://mwdl.org/docs/MWDL_Geospatial_Discovery_TF_Final_Report_SUBMITTED.pdf) 
+* [Best practices in geospatial metadata creation for MWDL Cultural Heritage Digital Repositories.](https://mwdl.org/wp-content/uploads/sites/58/2023/05/MWDL_Geospatial_Discovery_TF_Final_Report_SUBMITTED.pdf) 
 * [Instructions for assigning geospatial metadata using geonames.org](https://docs.google.com/document/d/1vmEy1vPcaKfhY0FAiKUgnVAvn5S6iDxBErf1X7ikuoA/edit)
 
 
