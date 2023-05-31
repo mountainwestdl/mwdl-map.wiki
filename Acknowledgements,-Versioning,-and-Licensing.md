@@ -27,6 +27,8 @@
 |3.0| 2019| Teresa Hebron and Liz Woolcott on behalf of the MWDL Metadata Application Profile Taskforce | Significant overhaul of application profile.  <p>**Changes to element table structure**: Added "MODS mapping" and "Element Describes" to each element table; Changed definition in element table from "DC Definition" to "Element Definition"; Changed requirement levels to "Required," "Recommended," and "Optional"; <p>**Changes to Elements**: Changed name of genre element to be medium; removed abstract, alternativeTitle, conversionSpecifications, coverage, isPartOf, tableOfContents, and transcription;  Adjusted definitions, How to Use instructions, and/or schemas for contributor, creator, date, description, extent, format, identifier, language, publisher, relation, rights, source, spatial, subject, temporal, title, and type; <p>**Changes to Profile**: Removed Section IV: Parsed Preservation Elements about Master Archival Files (Optional) ; updated Best Practices and General Guidelines ; established formal feedback and issue review process. |
 |3.0| December 7, 2020| Teresa Hebron on behalf of the MWDL Metadata Application Profile Taskforce| Annual review - no changes made|
 |3.0| February 23, 2022| Teresa Hebron on behalf of the MWDL Metadata Application Profile Taskforce| Annual review - no changes made|
+|3.0| May 31, 2023| Teresa Hebron on behalf of the MWDL Metadata Application Profile Taskforce| Updated links to MWDL website resources in Best Practices, General Guidelines following redesign|
+
 
 
 ## 3. Namespaces
