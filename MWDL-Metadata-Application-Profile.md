@@ -1,4 +1,4 @@
-![MWDL logo](https://mwdl.org/images/mainLogo.png)
+![MWDL logo](https://mwdl.org/wp-content/uploads/sites/58/2022/12/mainLogo.png)
 # Metadata Application Profile
 ## Version 3 (2019)
 
